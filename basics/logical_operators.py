@@ -15,3 +15,17 @@ if condition1 and condition2 and condition3:
 print("pracice 2")
 print(condition1 or condition2)
 print(condition1 or condition3)
+
+if condition1 or condition2 or condition3:
+    print("one of the conditions is satisfied")
+
+    condition1 = not condition2
+    print(condition1)
+    # conditon2 = False
+    condition1 = True
+    if not condition1 and condition2 or condition3:
+        print("what is happening")
+
+        int("logical operatot priority: ", False or True and True or False)
+        int("logical operatot priority: ", False or True and False or False)
+        int("logical operatot priority: ", True or False and False or False)

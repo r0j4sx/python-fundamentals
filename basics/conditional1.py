@@ -1,4 +1,3 @@
-
 score = 60
 if score > 80:
     print("Excellent job")

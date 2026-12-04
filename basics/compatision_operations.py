@@ -11,5 +11,6 @@ result = temperature1 <= temperature2
 print(result)
 temperature1 = 34
 temperature2 = 34
-
+# != means not equal
 result = temperature1 != temperature2
+print(result)
